@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- فایل‌های PDF و Excel فاکتور در cacheDir/invoices ساخته می‌شوند -->
+    <cache-path
+        name="invoices_cache"
+        path="invoices/" />
+
+    <!-- عکس فاکتورهای خرید تأمین‌کنندگان در filesDir/invoices ذخیره می‌شود -->
+    <files-path
+        name="purchase_invoice_photos"
+        path="invoices/" />
+</paths>
